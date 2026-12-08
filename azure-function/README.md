@@ -213,7 +213,8 @@ The project provides practical experience with cloud architecture, data processi
 
 ## 13. Repository
 
-GitHub: https://github.com/kuldeepsharma10199-web/greentech-analytics
+GitHub:https://github.com/kuldeepsharma10199-web/green-analysis.git
+
 
 ## 14. References
 
