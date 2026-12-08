@@ -224,8 +224,3 @@ GitHub: https://github.com/kuldeepsharma10199-web/green-analysis.git
 - NIST Cloud Computing: https://www.nist.gov/
 - OpenWeatherMap API: https://openweathermap.org/api
 - Terraform Documentation: https://developer.hashicorp.com/terraform/docs
-=======
-# greentech_analysis
-# greentech_analysis
->>>>>>> 3a0943b190ec7833805102ea318a083be55e81fa
-# green-analysis
