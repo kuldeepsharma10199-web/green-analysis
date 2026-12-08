@@ -131,7 +131,8 @@ Future improvements include deploying Azure Functions to an Azure subscription, 
 The GitHub repository contains the source code, README, API documentation, architecture diagram, and screenshots of implementation and testing.
 
 **GitHub Repository:**  
-https://github.com/kuldeepsharma10199-web/greentech-analytics
+https://github.com/kuldeepsharma10199-web/green-analysis.git
+
 
 
 
