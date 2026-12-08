@@ -205,4 +205,5 @@ The Azure endpoint was tested locally; therefore, its performance results should
 
 ## 9. Project Repository
 
-GitHub: https://github.com/kuldeepsharma10199-web/greentech-analytics
+GitHub: https://github.com/kuldeepsharma10199-web/green-analysis.git
+
